@@ -1,0 +1,729 @@
+<!doctype html>
+<html lang="ru">
+    <head>
+        <meta charset="UTF-8" />
+        <meta
+            name="viewport"
+            content="width=device-width, initial-scale=1.0, user-scalable=no"
+        />
+        <title>
+            000000000000000000000000000000000000000000000000000000000000001
+        </title>
+        <style>
+            @font-face {
+                font-family: "Cascadia Code";
+                src: url("https://cdn.jsdelivr.net/fontsource/fonts/cascadia-code@latest/latin-400-normal.woff2")
+                    format("woff2");
+                font-weight: 400;
+                font-style: normal;
+                font-display: swap;
+            }
+
+            html,
+            body {
+                margin: 0;
+                padding: 0;
+                width: 100%;
+                height: 100%;
+                overflow: hidden;
+                background: #000;
+                touch-action: none;
+            }
+
+            canvas {
+                position: fixed;
+                left: 0;
+                top: 0;
+                z-index: 1;
+                display: block;
+                width: 100%;
+                height: 100%;
+                background: transparent;
+            }
+
+            #bg-logo {
+                position: fixed;
+                inset: 0;
+                z-index: 0;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                pointer-events: none;
+            }
+
+            #bg-logo svg {
+                width: auto;
+                height: auto;
+                max-width: 30vw;
+                max-height: 50vh;
+                opacity: 0.1;
+            }
+
+            .top-ui {
+                position: fixed;
+                top: 0;
+                left: 0;
+                right: 0;
+                z-index: 2;
+                display: flex;
+                justify-content: space-between;
+                align-items: flex-start;
+                padding: 16px 20px;
+                pointer-events: none;
+            }
+
+            .top-ui a {
+                pointer-events: auto;
+            }
+
+            .corner-logo {
+                display: block;
+                height: 18px;
+                opacity: 0.8;
+                transition: opacity 0.2s ease;
+            }
+
+            .corner-logo svg {
+                height: 18px;
+                width: auto;
+                display: block;
+            }
+
+            .corner-logo:hover {
+                opacity: 0.5;
+            }
+
+            .corner-link {
+                font-family: "Cascadia Code", "Cascadia Mono", monospace;
+                font-size: 14px;
+                color: #fff;
+                text-decoration: none;
+                opacity: 0.7;
+                transition: opacity 0.2s ease;
+            }
+
+            .corner-link:hover {
+                opacity: 1;
+            }
+        </style>
+    </head>
+    <body>
+        <div id="bg-logo">
+            <svg
+                viewBox="0 0 450 300"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+            >
+                <g clip-path="url(#clip0_2_78)">
+                    <path
+                        d="M300.003 225L375.003 150L300.003 75L225.003 150V0H375.003L450.003 75V225L375.003 300H225.003L150.003 225L75 300H0V225L75.0029 150L0.00292969 75V0H75.0029L300.003 225Z"
+                        fill="white"
+                    />
+                </g>
+                <defs>
+                    <clipPath id="clip0_2_78">
+                        <rect width="450.003" height="300" fill="white" />
+                    </clipPath>
+                </defs>
+            </svg>
+        </div>
+        <div class="top-ui">
+            <a
+                class="corner-logo"
+                href="https://cv.xlsft.ru"
+                target="_blank"
+                rel="noopener"
+            >
+                <svg
+                    viewBox="0 0 480 100"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                >
+                    <g clip-path="url(#clip0_1_7)">
+                        <path
+                            d="M100.001 75L125.001 50L100.001 25L75.001 50V0H125.001L150.001 25V75L125.001 100H75.001L50.001 75L25 100H0V75L25.001 50L0.000976562 25V0H25.001L100.001 75Z"
+                            fill="#2B7FFF"
+                        />
+                        <path
+                            d="M201.798 83L220.032 58.4375L201.798 33.3125H216.938L226.126 48.875L235.313 33.3125H250.454L231.985 58.0625L250.454 83H235.313L225.938 67.4375L216.938 83H201.798ZM289.782 83.9375C277.267 83.9375 272.11 77.4219 272.11 62.2812V24.3594H258.048V12.6875H284.767V61.8125C284.767 68.0469 286.126 70.7188 293.532 70.7188C296.485 70.7188 299.626 70.1562 303.938 68.9375L305.392 81.9688C300.048 83.375 295.407 83.9375 289.782 83.9375ZM334.782 83.9375C327.188 83.9375 321.423 83.4688 317.017 82.5312L318.517 70.3906C326.392 71.375 331.735 71.8906 334.782 71.8906C343.267 71.8906 346.876 70.8125 346.876 68.2344C346.876 66.7344 345.985 65.9375 343.923 65.3281L327.751 60.6406C321.095 58.7188 317.767 54.9219 317.767 48.2188C317.767 37.5312 326.673 32.375 345.001 32.375C349.22 32.375 353.813 32.7031 358.923 33.3125L357.563 45.0781C351.845 44.6094 347.673 44.4219 344.72 44.4219C334.923 44.4219 330.751 45.4531 330.751 47.9375C330.751 49.5312 331.595 50.2344 333.563 50.7969L347.485 54.6406C356.017 56.9844 360.235 61.25 360.235 68.2812C360.235 78.8281 351.938 83.9375 334.782 83.9375ZM384.235 83V54.0781H369.142V43.2031H384.235V37.5312C384.235 20.2812 392.485 11.75 409.126 11.75C413.157 11.75 416.485 12.0312 420.235 12.6875L419.017 24.4531C414.845 23.9844 411.798 23.7969 408.845 23.7969C400.829 23.7969 396.892 28.1562 396.892 37.0625V43.2031H416.673V54.0781H396.892V83H384.235ZM461.673 83.9375C444.517 83.9375 437.392 77.4219 437.392 62.2812V44.9844H425.485V33.3125H437.392V18.3125H450.048V33.3125H472.079V44.9844H450.048V61.0625C450.048 68.6562 453.657 71.8906 462.61 71.8906C465.47 71.8906 468.61 71.5156 472.829 70.9531L473.954 82.8125C469.829 83.5625 466.126 83.9375 461.673 83.9375Z"
+                            fill="white"
+                        />
+                    </g>
+                    <defs>
+                        <clipPath id="clip0_1_7">
+                            <rect width="480.001" height="100" fill="white" />
+                        </clipPath>
+                    </defs>
+                </svg>
+            </a>
+            <a
+                class="corner-link"
+                href="https://github.com/xlsft"
+                target="_blank"
+                rel="noopener"
+                >Github</a
+            >
+        </div>
+        <canvas id="c"></canvas>
+        <script>
+            const canvas = document.getElementById("c");
+            const ctx = canvas.getContext("2d");
+
+            let width, height, dpr;
+
+            function resize() {
+                const vp = window.visualViewport || {};
+                dpr = window.devicePixelRatio || 1;
+                width = vp.width || window.innerWidth;
+                height = vp.height || window.innerHeight;
+                canvas.width = width * dpr;
+                canvas.height = height * dpr;
+                canvas.style.width = width + "px";
+                canvas.style.height = height + "px";
+                if (window.visualViewport) {
+                    canvas.style.left = window.visualViewport.offsetLeft + "px";
+                    canvas.style.top = window.visualViewport.offsetTop + "px";
+                }
+                ctx.setTransform(1, 0, 0, 1, 0, 0);
+                ctx.scale(dpr, dpr);
+            }
+            resize();
+            window.addEventListener("resize", resize);
+            if (window.visualViewport) {
+                window.visualViewport.addEventListener("resize", resize);
+            }
+
+            const Vec = {
+                add: (a, b) => ({ x: a.x + b.x, y: a.y + b.y }),
+                sub: (a, b) => ({ x: a.x - b.x, y: a.y - b.y }),
+                mul: (a, s) => ({ x: a.x * s, y: a.y * s }),
+                dot: (a, b) => a.x * b.x + a.y * b.y,
+                cross: (a, b) => a.x * b.y - a.y * b.x,
+                len: (a) => Math.hypot(a.x, a.y),
+                norm: (a) => {
+                    const l = Math.hypot(a.x, a.y);
+                    return l > 1e-9
+                        ? { x: a.x / l, y: a.y / l }
+                        : { x: 0, y: 0 };
+                },
+                rotate: (v, angle) => {
+                    const c = Math.cos(angle),
+                        s = Math.sin(angle);
+                    return { x: v.x * c - v.y * s, y: v.x * s + v.y * c };
+                },
+            };
+
+            const ZERO_COUNT = 62;
+            const ONE_COUNT = 1;
+
+            // Ширина единицы: на узких экранах до 20%, на широких плавно уменьшается к ~5%
+            // (ширина глифа моноширинного шрифта ≈ 0.6 * font-size)
+            const oneGlyphWidthRatio = 0.05 + 0.15 * Math.exp(-width / 1300);
+            const ONE_SIZE = (width * oneGlyphWidthRatio) / 0.6;
+            const ZERO_SIZE = ONE_SIZE / 2;
+
+            const GRAVITY = 1800;
+            const RESTITUTION = 0.35;
+            const FRICTION = 0.12;
+            const AIR_DAMP = 0.9998;
+            const ANG_DAMP = 0.998;
+            const SUB_STEPS = 8;
+            const DT = 1 / 60 / SUB_STEPS;
+            const DRAG_K = 6000;
+            const DRAG_C = 90;
+            const PARTICLE_IMPACT_THRESHOLD = 160;
+            const PARTICLE_IMPACT_PER_PARTICLE = 70;
+            const PARTICLES_MAX_PER_HIT = 28;
+            const PARTICLES_GLOBAL_MAX = 1200;
+            const SLEEP_VEL_EPS = 3;
+            const SLEEP_ANG_EPS = 0.03;
+            const SLEEP_FRAMES = 12;
+            const WAKE_IMPACT = 10;
+            const SETTLE_DAMP_SPEED = 22;
+            const SETTLE_DAMP_FACTOR = 0.82;
+
+            function createBody(char, x, y, size) {
+                const r = size * 0.45;
+                const mass = char === "1" ? 4 : 1;
+                const color = char === "1" ? "#2B7FFF" : "#ffffff";
+                return {
+                    char,
+                    size,
+                    r,
+                    pos: { x, y },
+                    vel: { x: (Math.random() - 0.5) * 120, y: 0 },
+                    angle: (Math.random() - 0.5) * 0.5,
+                    angVel: (Math.random() - 0.5) * 2,
+                    mass,
+                    invM: 1 / mass,
+                    invI: 1 / (0.5 * mass * r * r),
+                    color,
+                    particleCooldown: 0,
+                    awake: true,
+                    sleepCounter: 0,
+                };
+            }
+
+            const bodies = [];
+            const total = ZERO_COUNT + ONE_COUNT;
+            const spacingY = ONE_SIZE * 1.6;
+
+            for (let i = 0; i < ZERO_COUNT; i++) {
+                const x = Math.random() * width;
+                const y = -spacingY * (i + 1) - Math.random() * spacingY * 2;
+                bodies.push(createBody("0", x, y, ZERO_SIZE));
+            }
+
+            {
+                const x = Math.random() * width;
+                const y =
+                    -spacingY * (total + 1) - Math.random() * spacingY * 2;
+                bodies.push(createBody("1", x, y, ONE_SIZE));
+            }
+
+            const particles = [];
+
+            let draggedBody = null;
+            let grabLocal = { x: 0, y: 0 };
+            const pointer = { x: 0, y: 0 };
+            const pointerHistory = [];
+            let accelX = 0,
+                accelY = 0,
+                sensorActive = false;
+            let motionPermissionRequested = false;
+            let gravityVector = { x: 0, y: GRAVITY };
+
+            function updateGravityVector() {
+                const gSensor = 9.8;
+                const gx = -accelX;
+                const gy = -accelY;
+                const m = Math.hypot(gx, gy);
+                if (!sensorActive || m < 2) {
+                    gravityVector = { x: 0, y: GRAVITY };
+                } else {
+                    const scale = GRAVITY / gSensor;
+                    gravityVector = { x: gx * scale, y: gy * scale };
+                }
+            }
+
+            function initSensor() {
+                if ("Accelerometer" in window) {
+                    try {
+                        const acc = new Accelerometer({ frequency: 60 });
+                        acc.addEventListener("reading", () => {
+                            accelX = acc.x;
+                            accelY = acc.y;
+                            sensorActive = true;
+                        });
+                        acc.addEventListener("error", (e) => {
+                            console.error(
+                                "Accelerometer error:",
+                                e.error.name,
+                                e.error.message,
+                            );
+                        });
+                        acc.start();
+                    } catch (err) {
+                        console.error("Accelerometer init failed:", err);
+                    }
+                } else if (
+                    window.DeviceMotionEvent &&
+                    typeof DeviceMotionEvent.requestPermission !== "function"
+                ) {
+                    window.addEventListener("devicemotion", onDeviceMotion);
+                }
+            }
+
+            function onDeviceMotion(e) {
+                const a = e.accelerationIncludingGravity;
+                if (a && a.x !== null && a.y !== null) {
+                    accelX = a.x;
+                    accelY = a.y;
+                    sensorActive = true;
+                }
+            }
+
+            function getPointerPos(e) {
+                return { x: e.clientX, y: e.clientY };
+            }
+
+            function pickBody(pos) {
+                let best = null;
+                let bestDist = Infinity;
+                for (const b of bodies) {
+                    const d = Vec.len(Vec.sub(pos, b.pos));
+                    if (d < b.r * 1.3 && d < bestDist) {
+                        best = b;
+                        bestDist = d;
+                    }
+                }
+                return best;
+            }
+
+            function onDown(e) {
+                if (
+                    !motionPermissionRequested &&
+                    window.DeviceMotionEvent &&
+                    typeof DeviceMotionEvent.requestPermission === "function"
+                ) {
+                    motionPermissionRequested = true;
+                    DeviceMotionEvent.requestPermission()
+                        .then((state) => {
+                            if (state === "granted") {
+                                window.addEventListener(
+                                    "devicemotion",
+                                    onDeviceMotion,
+                                );
+                            }
+                        })
+                        .catch((err) =>
+                            console.error(
+                                "DeviceMotion permission denied:",
+                                err,
+                            ),
+                        );
+                }
+
+                const pos = getPointerPos(e);
+                const b = pickBody(pos);
+                if (b) {
+                    b.awake = true;
+                    b.sleepCounter = 0;
+                    draggedBody = b;
+                    grabLocal = Vec.rotate(Vec.sub(pos, b.pos), -b.angle);
+                    pointer.x = pos.x;
+                    pointer.y = pos.y;
+                    pointerHistory.length = 0;
+                    pointerHistory.push({
+                        x: pos.x,
+                        y: pos.y,
+                        t: performance.now(),
+                    });
+                }
+            }
+
+            function onMove(e) {
+                const pos = getPointerPos(e);
+                pointer.x = pos.x;
+                pointer.y = pos.y;
+                const now = performance.now();
+                pointerHistory.push({ x: pos.x, y: pos.y, t: now });
+                if (pointerHistory.length > 6) pointerHistory.shift();
+            }
+
+            function onUp() {
+                if (!draggedBody) return;
+                let vx = 0,
+                    vy = 0,
+                    dt = 0;
+                const now = performance.now();
+                for (let i = pointerHistory.length - 1; i >= 0; i--) {
+                    const p = pointerHistory[i];
+                    const d = now - p.t;
+                    if (d > 80) break;
+                    vx += (pointer.x - p.x) / (d + 1e-3);
+                    vy += (pointer.y - p.y) / (d + 1e-3);
+                    dt++;
+                }
+                if (dt > 0) {
+                    const r = Vec.rotate(grabLocal, draggedBody.angle);
+                    const throwImpulse = {
+                        x: (vx / dt) * draggedBody.mass * 0.12,
+                        y: (vy / dt) * draggedBody.mass * 0.12,
+                    };
+                    draggedBody.vel = Vec.add(
+                        draggedBody.vel,
+                        Vec.mul(throwImpulse, draggedBody.invM),
+                    );
+                    draggedBody.angVel +=
+                        Vec.cross(r, throwImpulse) * draggedBody.invI;
+                }
+                draggedBody = null;
+                pointerHistory.length = 0;
+            }
+
+            canvas.addEventListener("pointerdown", onDown);
+            window.addEventListener("pointermove", onMove);
+            window.addEventListener("pointerup", onUp);
+            window.addEventListener("pointercancel", onUp);
+
+            function applyDragSpring() {
+                if (!draggedBody) return;
+                const b = draggedBody;
+                b.awake = true;
+                b.sleepCounter = 0;
+                const r = Vec.rotate(grabLocal, b.angle);
+                const grabWorld = Vec.add(b.pos, r);
+                const toPointer = Vec.sub(pointer, grabWorld);
+                const spring = Vec.mul(toPointer, DRAG_K);
+
+                const grabVel = Vec.add(
+                    b.vel,
+                    Vec.mul({ x: -r.y, y: r.x }, b.angVel),
+                );
+                const damping = Vec.mul(grabVel, -DRAG_C);
+                const force = Vec.add(spring, damping);
+                const impulse = Vec.mul(force, DT);
+
+                b.vel = Vec.add(b.vel, Vec.mul(impulse, b.invM));
+                b.angVel += Vec.cross(r, impulse) * b.invI;
+            }
+
+            function spawnParticles(source, contact, outwardNormal, impact) {
+                if (source.particleCooldown > 0) return;
+                const excess = impact - PARTICLE_IMPACT_THRESHOLD;
+                if (excess <= 0) return;
+                let count =
+                    Math.floor(excess / PARTICLE_IMPACT_PER_PARTICLE) + 1;
+                if (count > PARTICLES_MAX_PER_HIT)
+                    count = PARTICLES_MAX_PER_HIT;
+                if (particles.length + count > PARTICLES_GLOBAL_MAX) {
+                    particles.splice(
+                        0,
+                        particles.length + count - PARTICLES_GLOBAL_MAX,
+                    );
+                }
+                const baseAngle = Math.atan2(outwardNormal.y, outwardNormal.x);
+                for (let i = 0; i < count; i++) {
+                    const angle =
+                        baseAngle + (Math.random() - 0.5) * (Math.PI / 1.2);
+                    const speed = impact * (0.1 + Math.random() * 0.25);
+                    const life = 0.4 + Math.random() * 0.4;
+                    particles.push({
+                        x: contact.x + (Math.random() - 0.5) * source.r * 0.25,
+                        y: contact.y + (Math.random() - 0.5) * source.r * 0.25,
+                        vx: Math.cos(angle) * speed,
+                        vy: Math.sin(angle) * speed,
+                        life,
+                        maxLife: life,
+                        size: 1.5 + Math.random() * 2.5,
+                        color: source.color,
+                    });
+                }
+                source.particleCooldown = 6;
+            }
+
+            function resolveBodyCollision(a, b) {
+                if (!a.awake && !b.awake) return;
+
+                const dp = Vec.sub(b.pos, a.pos);
+                const dist = Vec.len(dp);
+                const minDist = a.r + b.r;
+                if (dist >= minDist || dist === 0) return;
+
+                const n = Vec.norm(dp);
+                const overlap = minDist - dist;
+                const totalInv = a.invM + b.invM;
+                const correction = Vec.mul(n, overlap / totalInv);
+                a.pos = Vec.sub(a.pos, Vec.mul(correction, a.invM));
+                b.pos = Vec.add(b.pos, Vec.mul(correction, b.invM));
+
+                const ra = Vec.mul(n, a.r);
+                const rb = Vec.mul(n, -b.r);
+
+                const va = Vec.add(
+                    a.vel,
+                    Vec.mul({ x: -ra.y, y: ra.x }, a.angVel),
+                );
+                const vb = Vec.add(
+                    b.vel,
+                    Vec.mul({ x: -rb.y, y: rb.x }, b.angVel),
+                );
+                const rv = Vec.sub(vb, va);
+                const rvn = Vec.dot(rv, n);
+
+                const impact = -rvn;
+                if (impact > WAKE_IMPACT) {
+                    a.awake = true;
+                    a.sleepCounter = 0;
+                    b.awake = true;
+                    b.sleepCounter = 0;
+                }
+
+                if (
+                    impact > PARTICLE_IMPACT_THRESHOLD &&
+                    b.particleCooldown <= 0
+                ) {
+                    const contactB = Vec.add(b.pos, rb);
+                    spawnParticles(b, contactB, { x: -n.x, y: -n.y }, impact);
+                }
+
+                if (rvn > 0) return;
+
+                const denom =
+                    a.invM +
+                    b.invM +
+                    Vec.cross(ra, n) ** 2 * a.invI +
+                    Vec.cross(rb, n) ** 2 * b.invI;
+                const e = impact < WAKE_IMPACT ? 0 : RESTITUTION;
+                const j = (-(1 + e) * rvn) / denom;
+                const impulse = Vec.mul(n, j);
+
+                a.vel = Vec.sub(a.vel, Vec.mul(impulse, a.invM));
+                b.vel = Vec.add(b.vel, Vec.mul(impulse, b.invM));
+                a.angVel -= Vec.cross(ra, impulse) * a.invI;
+                b.angVel += Vec.cross(rb, impulse) * b.invI;
+
+                const tangent = Vec.sub(rv, Vec.mul(n, rvn));
+                const tl = Vec.len(tangent);
+                if (tl > 1e-6) {
+                    const t = Vec.mul(tangent, 1 / tl);
+                    let jt = (-FRICTION * Vec.dot(rv, t)) / denom;
+                    const maxT = FRICTION * Math.abs(j);
+                    if (jt > maxT) jt = maxT;
+                    if (jt < -maxT) jt = -maxT;
+                    const fImp = Vec.mul(t, jt);
+                    a.vel = Vec.sub(a.vel, Vec.mul(fImp, a.invM));
+                    b.vel = Vec.add(b.vel, Vec.mul(fImp, b.invM));
+                    a.angVel -= Vec.cross(ra, fImp) * a.invI;
+                    b.angVel += Vec.cross(rb, fImp) * b.invI;
+                }
+            }
+
+            function applyWallImpulse(b, n, r) {
+                const vc = Vec.add(
+                    b.vel,
+                    Vec.mul({ x: -r.y, y: r.x }, b.angVel),
+                );
+                const rvn = Vec.dot(vc, n);
+                if (rvn > 0) return;
+                const impact = -rvn;
+                const denom = b.invM + Vec.cross(r, n) ** 2 * b.invI;
+                const e = impact < WAKE_IMPACT ? 0 : RESTITUTION;
+                const j = (-(1 + e) * rvn) / denom;
+                const impulse = Vec.mul(n, j);
+                b.vel = Vec.add(b.vel, Vec.mul(impulse, b.invM));
+                b.angVel += Vec.cross(r, impulse) * b.invI;
+
+                const tangent = Vec.sub(vc, Vec.mul(n, rvn));
+                const tl = Vec.len(tangent);
+                if (tl > 1e-6) {
+                    const t = Vec.mul(tangent, -1 / tl);
+                    let jt = (-FRICTION * Vec.dot(vc, t)) / denom;
+                    const maxT = FRICTION * Math.abs(j);
+                    if (jt > maxT) jt = maxT;
+                    if (jt < -maxT) jt = -maxT;
+                    const fImp = Vec.mul(t, jt);
+                    b.vel = Vec.add(b.vel, Vec.mul(fImp, b.invM));
+                    b.angVel += Vec.cross(r, fImp) * b.invI;
+                }
+            }
+
+            function resolveWalls(b) {
+                if (b.pos.y + b.r > height) {
+                    const overlap = b.pos.y + b.r - height;
+                    b.pos.y -= overlap;
+                    applyWallImpulse(b, { x: 0, y: -1 }, { x: 0, y: b.r });
+                }
+                if (b.pos.x - b.r < 0) {
+                    const overlap = b.r - b.pos.x;
+                    b.pos.x += overlap;
+                    applyWallImpulse(b, { x: 1, y: 0 }, { x: -b.r, y: 0 });
+                }
+                if (b.pos.x + b.r > width) {
+                    const overlap = b.pos.x + b.r - width;
+                    b.pos.x -= overlap;
+                    applyWallImpulse(b, { x: -1, y: 0 }, { x: b.r, y: 0 });
+                }
+            }
+
+            function step() {
+                for (let s = 0; s < SUB_STEPS; s++) {
+                    for (const b of bodies) {
+                        if (!b.awake) continue;
+                        b.vel.x += gravityVector.x * DT;
+                        b.vel.y += gravityVector.y * DT;
+                        b.vel = Vec.mul(b.vel, AIR_DAMP);
+                        b.angVel *= ANG_DAMP;
+                        b.pos = Vec.add(b.pos, Vec.mul(b.vel, DT));
+                        b.angle += b.angVel * DT;
+                    }
+
+                    for (let i = 0; i < bodies.length; i++) {
+                        for (let j = i + 1; j < bodies.length; j++) {
+                            resolveBodyCollision(bodies[i], bodies[j]);
+                        }
+                        if (bodies[i].awake) resolveWalls(bodies[i]);
+                    }
+
+                    applyDragSpring();
+                }
+
+                for (const b of bodies) {
+                    if (b.particleCooldown > 0) b.particleCooldown--;
+                    if (!b.awake) continue;
+
+                    const speed = Vec.len(b.vel);
+                    if (speed < SETTLE_DAMP_SPEED) {
+                        b.vel = Vec.mul(b.vel, SETTLE_DAMP_FACTOR);
+                        b.angVel *= SETTLE_DAMP_FACTOR;
+                    }
+
+                    if (
+                        speed < SLEEP_VEL_EPS &&
+                        Math.abs(b.angVel) < SLEEP_ANG_EPS
+                    ) {
+                        b.sleepCounter++;
+                        if (b.sleepCounter >= SLEEP_FRAMES) {
+                            b.awake = false;
+                            b.vel = { x: 0, y: 0 };
+                            b.angVel = 0;
+                        }
+                    } else {
+                        b.sleepCounter = 0;
+                    }
+                }
+            }
+
+            function updateParticles(dt) {
+                for (let i = particles.length - 1; i >= 0; i--) {
+                    const p = particles[i];
+                    p.vy += 400 * dt;
+                    p.x += p.vx * dt;
+                    p.y += p.vy * dt;
+                    p.life -= dt;
+                    p.size *= 0.97;
+                    if (p.life <= 0 || p.size < 0.3) particles.splice(i, 1);
+                }
+            }
+
+            function draw() {
+                ctx.clearRect(0, 0, width, height);
+                for (const b of bodies) {
+                    ctx.save();
+                    ctx.translate(b.pos.x, b.pos.y);
+                    ctx.rotate(b.angle);
+                    ctx.fillStyle = b.color;
+                    ctx.font = `${b.size}px 'Cascadia Code', 'Cascadia Mono', monospace`;
+                    ctx.textAlign = "center";
+                    ctx.textBaseline = "middle";
+                    ctx.fillText(b.char, 0, 0);
+                    ctx.restore();
+                }
+
+                for (const p of particles) {
+                    const alpha = Math.max(0, p.life / p.maxLife);
+                    ctx.globalAlpha = alpha;
+                    ctx.fillStyle = p.color;
+                    ctx.beginPath();
+                    ctx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
+                    ctx.fill();
+                }
+                ctx.globalAlpha = 1;
+            }
+
+            function loop() {
+                updateGravityVector();
+                step();
+                updateParticles(1 / 60);
+                draw();
+                requestAnimationFrame(loop);
+            }
+
+            document.fonts.ready.then(() => {
+                initSensor();
+                loop();
+            });
+        </script>
+    </body>
+</html>
