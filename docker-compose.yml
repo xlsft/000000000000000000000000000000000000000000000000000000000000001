@@ -1,0 +1,7 @@
+services:
+  0x62plus1:
+    image: registry.xlsft.ru/0x62plus1:latest
+    container_name: 0x62plus1
+    ports:
+      - "10001:80"
+    restart: unless-stopped
