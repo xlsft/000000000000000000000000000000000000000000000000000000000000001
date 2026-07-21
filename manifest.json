@@ -1,0 +1,25 @@
+{
+  "name": "000000000000000000000000000000000000000000000000000000000000001",
+  "short_name": "0x62+1",
+  "description": "Play with 62 zeros and 1 one in a physics-driven interactive canvas. Drag, throw and collide binary digits right in your browser.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "orientation": "any",
+  "lang": "ru",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/favicon.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ]
+}
