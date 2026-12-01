@@ -338,6 +338,7 @@
                     particleCooldown: 0,
                     awake: true,
                     sleepCounter: 0,
+                    entered: false,
                 };
             }
 
@@ -389,7 +390,7 @@
                         const acc = new Accelerometer({ frequency: 60 });
                         acc.addEventListener("reading", () => {
                             accelX = acc.x;
-                            accelY = acc.y;
+                            accelY = -acc.y; // унифицируем знак с DeviceMotion
                             sensorActive = true;
                         });
                         acc.addEventListener("error", (e) => {
@@ -687,6 +688,15 @@
             }
 
             function resolveWalls(b) {
+                if (b.pos.y + b.r > 0) {
+                    b.entered = true;
+                }
+
+                if (b.entered && b.pos.y - b.r < 0) {
+                    const overlap = b.r - b.pos.y;
+                    b.pos.y += overlap;
+                    applyWallImpulse(b, { x: 0, y: 1 }, { x: 0, y: -b.r });
+                }
                 if (b.pos.y + b.r > height) {
                     const overlap = b.pos.y + b.r - height;
                     b.pos.y -= overlap;
